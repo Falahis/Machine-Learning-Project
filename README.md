@@ -154,6 +154,8 @@ The `models/` directory contains the trained models and preprocessing objects re
 
 ## Notes
 
-- Large datasets are not included in the repository and should be downloaded separately.
-- Saved models are provided to allow users to run the GUI without retraining every model.
-- Run the notebooks when you want to reproduce the training and evaluation process.
+- Some saved model files, particularly `pca_100.joblib` and `pca_300.joblib`, exceed GitHub's 100 MB file size limit and are therefore not included in this repository.
+- These files are generated during the training process in Part B.
+- To use the GUI with these models, run the corresponding notebook to regenerate the required files and place them in the appropriate directory under `Models/`.
+- Large datasets are also excluded from the repository. Download links are provided in their respective project sections.
+- All other required dependencies are listed in `requirements.txt`.
